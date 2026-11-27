@@ -1,11 +1,11 @@
 
-<small><div align="center"></span>The past doesn't go away. So you can either live with it forever, or you can do something about it.
+<small><div align="center"></span>Maybe you'll live long enough to forgive yourselves.
+
 </span>
 
  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 
 
-<small><img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/56333acd-1e0e-4d4f-bd8a-5adf03a6a9b1" />
-
+<small><img width="1200" height="510" alt="image" src="https://github.com/user-attachments/assets/b507a0bd-3b4a-4541-ac47-0dcaf32d9d94" />
 
 
  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 
